@@ -1,15 +1,9 @@
 #include <Arduino.h>
 #include "SwitchControllerESP32.h"
 
-#define LED_PIN 35  // ATOMS3のLEDピン
-
 void setup() {
   Serial.begin(115200);
   delay(1000);
-
-  // LEDピンを出力として設定
-  pinMode(LED_PIN, OUTPUT);
-  digitalWrite(LED_PIN, HIGH);  // LED点灯（起動確認用）
 
   Serial.println("\n=================================");
   Serial.println("ATOMS3-CAM Switch Controller");
